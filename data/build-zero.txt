@@ -1,0 +1,12 @@
+Build Zero is the smallest possible build.
+It checks that your repository, your workflow and the club agree.
+You do not write any code for it.
+You start the workflow, it counts this file, and the club checks the run.
+If every check passes, you earn your first verified stamp.
+Real builds work the same way, with real measurements.
+A model, tool or paper came out this week.
+You build something small that measures what it claims.
+The club checks that the run happened, on the pinned data, after the release.
+It cannot check that you understood the code.
+That is what replication by other members is for.
+Welcome to the club.
